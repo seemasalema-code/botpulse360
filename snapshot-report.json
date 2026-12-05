@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:56:20.778901+00:00",
+  "generatedAt": "2026-12-05T01:26:26.184574+00:00",
   "sourceFile": "dashboard-source.xlsx",
   "current": {
     "Chatbot Projects": {
@@ -21,12 +21,12 @@
   },
   "previous": {
     "Chatbot Projects": {
-      "rows": 276,
+      "rows": 291,
       "revenue": 0
     },
     "Chatbot R&M": {
-      "rows": 1405,
-      "revenue": 39453894.0
+      "rows": 1437,
+      "revenue": 39823894.0
     },
     "WA_Consumables": {
       "rows": 1107,
@@ -39,12 +39,12 @@
   },
   "comparison": {
     "Chatbot Projects": {
-      "rowDelta": 15,
+      "rowDelta": 0,
       "revenueDelta": 0
     },
     "Chatbot R&M": {
-      "rowDelta": 32,
-      "revenueDelta": 370000.0
+      "rowDelta": 0,
+      "revenueDelta": 0.0
     },
     "WA_Consumables": {
       "rowDelta": 0,

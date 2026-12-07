@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T03:53:12.386238+00:00",
+  "generatedAt": "2026-12-07T14:18:48.396657+00:00",
   "sourceFile": "dashboard-source.xlsx",
   "current": {
     "Chatbot Projects": {
-      "rows": 291,
+      "rows": 292,
       "revenue": 0
     },
     "Chatbot R&M": {
@@ -39,7 +39,7 @@
   },
   "comparison": {
     "Chatbot Projects": {
-      "rowDelta": 0,
+      "rowDelta": 1,
       "revenueDelta": 0
     },
     "Chatbot R&M": {
